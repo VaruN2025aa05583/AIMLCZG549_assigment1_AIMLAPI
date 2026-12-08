@@ -1,0 +1,97 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/deployments/name/telco-churn-data-pipeline/churn-pipeline-every-2-min",
+    "body": null
+  },
+  "status_code": 200,
+  "response": {
+    "id": "027d4aa8-ebaf-498c-b507-0f9638e6de41",
+    "created": "2026-12-08T09:57:23.368757Z",
+    "updated": "2026-12-08T10:52:48.677588Z",
+    "infra_overrides": {},
+    "name": "churn-pipeline-every-2-min",
+    "version_id": "06b17e17-c897-75d5-8000-a5892614b255",
+    "version": "16f58819f94681c79dbc2b93ebf1d254",
+    "version_info": {
+      "type": "prefect:simple",
+      "version": "16f58819f94681c79dbc2b93ebf1d254"
+    },
+    "branch": null,
+    "root": null,
+    "base": null,
+    "description": "Ingest -> pre-process -> EDA for Telco churn data, every 2 minutes.",
+    "flow_id": "7a0544d2-360b-45c6-8f45-e3b4d5f08189",
+    "schedule": {
+      "interval": 120.0,
+      "anchor_date": "2026-12-08T10:52:44.487184Z",
+      "timezone": "UTC"
+    },
+    "is_schedule_active": true,
+    "paused": false,
+    "disabled": false,
+    "pending_claim": null,
+    "schedules": [
+      {
+        "id": "13883e36-ac4e-4e79-81ad-31e504f11cb8",
+        "created": "2026-12-08T10:52:44.505661Z",
+        "updated": "2026-12-08T11:21:17.524961Z",
+        "deployment_id": "027d4aa8-ebaf-498c-b507-0f9638e6de41",
+        "schedule": {
+          "interval": 120.0,
+          "anchor_date": "2026-12-08T10:52:44.487184Z",
+          "timezone": "UTC"
+        },
+        "active": true,
+        "last_scheduled_at": "2026-12-08T11:21:17.574107Z",
+        "soonest_scheduled_run": "2026-12-08T11:22:44.487184Z",
+        "latest_scheduled_run": "2026-12-08T13:22:44.487184Z",
+        "max_active_runs": null,
+        "max_scheduled_runs": null,
+        "catchup": false,
+        "parameters": {},
+        "slug": null
+      }
+    ],
+    "concurrency_limit": null,
+    "global_concurrency_limit": null,
+    "concurrency_options": null,
+    "job_variables": {},
+    "parameters": {},
+    "tags": [
+      "assignment-1",
+      "churn",
+      "dataops"
+    ],
+    "labels": {
+      "prefect.flow.id": "7a0544d2-360b-45c6-8f45-e3b4d5f08189"
+    },
+    "work_queue_name": null,
+    "work_queue_id": null,
+    "last_polled": "2026-12-08T11:23:39.138571Z",
+    "parameter_openapi_schema": {
+      "type": "object",
+      "title": "Parameters",
+      "properties": {}
+    },
+    "path": ".",
+    "pull_steps": null,
+    "entrypoint": "src/flows.py:churn_data_pipeline",
+    "manifest_path": null,
+    "storage_document_id": null,
+    "infrastructure_document_id": null,
+    "created_by": {
+      "id": "7ee07db0-cc92-483a-86da-64a09930459a",
+      "type": "USER",
+      "display_value": "xi5-amargosa-nebula"
+    },
+    "updated_by": {
+      "id": "7ee07db0-cc92-483a-86da-64a09930459a",
+      "type": "USER",
+      "display_value": "xi5-amargosa-nebula"
+    },
+    "work_pool_name": null,
+    "status": "READY",
+    "enforce_parameter_schema": true
+  }
+}

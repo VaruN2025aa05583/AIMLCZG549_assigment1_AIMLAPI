@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/logs/filter",
+    "body": {
+      "logs": {
+        "flow_run_id": {
+          "any_": [
+            "06b17e8a-599b-7809-8000-34037b8fa87b"
+          ]
+        }
+      },
+      "sort": "TIMESTAMP_ASC",
+      "limit": 8
+    }
+  },
+  "status_code": 200,
+  "response": []
+}

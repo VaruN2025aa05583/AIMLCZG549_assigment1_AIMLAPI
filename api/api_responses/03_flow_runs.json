@@ -1,0 +1,480 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/flow_runs/filter",
+    "body": {
+      "flow_runs": {
+        "deployment_id": {
+          "any_": [
+            "027d4aa8-ebaf-498c-b507-0f9638e6de41"
+          ]
+        }
+      },
+      "sort": "START_TIME_DESC",
+      "limit": 5
+    }
+  },
+  "status_code": 200,
+  "response": [
+    {
+      "id": "06b17e8a-599b-7809-8000-34037b8fa87b",
+      "created": "2026-12-08T11:23:17.603571Z",
+      "updated": "2026-12-08T11:23:17.603574Z",
+      "name": "outgoing-dachshund",
+      "flow_id": "7a0544d2-360b-45c6-8f45-e3b4d5f08189",
+      "flow_name": "telco-churn-data-pipeline",
+      "flow_version": null,
+      "state_id": "06b17e8a-599b-78a0-8000-ea59c68e3539",
+      "deployment_id": "027d4aa8-ebaf-498c-b507-0f9638e6de41",
+      "deployment_version_id": "06b17e17-c897-75d5-8000-a5892614b255",
+      "deployment_version_info": {
+        "type": "prefect:simple",
+        "version": "16f58819f94681c79dbc2b93ebf1d254"
+      },
+      "deployment_version": "16f58819f94681c79dbc2b93ebf1d254",
+      "work_queue_id": null,
+      "work_queue_name": null,
+      "parameters": {},
+      "idempotency_key": "scheduled 027d4aa8-ebaf-498c-b507-0f9638e6de41 13883e36-ac4e-4e79-81ad-31e504f11cb8 2026-12-08 13:24:44.487184+00:00",
+      "context": {},
+      "empirical_policy": {
+        "max_retries": 0,
+        "retry_delay_seconds": 0.0,
+        "retries": null,
+        "retry_delay": null,
+        "pause_keys": [],
+        "resuming": false,
+        "retry_type": null
+      },
+      "tags": [
+        "auto-scheduled",
+        "assignment-1",
+        "churn",
+        "dataops"
+      ],
+      "labels": {
+        "prefect.flow.id": "7a0544d2-360b-45c6-8f45-e3b4d5f08189",
+        "prefect.deployment.id": "027d4aa8-ebaf-498c-b507-0f9638e6de41"
+      },
+      "parent_task_run_id": null,
+      "state_type": "SCHEDULED",
+      "state_name": "Scheduled",
+      "run_count": 0,
+      "expected_start_time": "2026-12-08T13:24:44.487184Z",
+      "next_scheduled_start_time": "2026-12-08T13:24:44.487184Z",
+      "start_time": null,
+      "end_time": null,
+      "total_run_time": 0.0,
+      "estimated_run_time": 0.0,
+      "estimated_start_time_delta": 0.0,
+      "auto_scheduled": true,
+      "infrastructure_document_id": null,
+      "infrastructure_pid": null,
+      "created_by": {
+        "id": "13883e36-ac4e-4e79-81ad-31e504f11cb8",
+        "type": "SCHEDULE",
+        "display_value": "_InternalIntervalSchedule"
+      },
+      "work_pool_id": null,
+      "work_pool_name": null,
+      "state": {
+        "id": "06b17e8a-599b-78a0-8000-ea59c68e3539",
+        "type": "SCHEDULED",
+        "name": "Scheduled",
+        "timestamp": "2026-12-08T11:23:17.600499Z",
+        "message": "Flow run scheduled",
+        "data": null,
+        "state_details": {
+          "flow_run_id": null,
+          "task_run_id": null,
+          "child_flow_run_id": null,
+          "scheduled_time": "2026-12-08T13:24:44.487184Z",
+          "cache_key": null,
+          "cache_expiration": null,
+          "deferred": null,
+          "untrackable_result": false,
+          "pause_timeout": null,
+          "pause_reschedule": false,
+          "pause_key": null,
+          "run_input_keyset": null,
+          "refresh_cache": null,
+          "retriable": null,
+          "transition_id": null,
+          "task_parameters_id": null,
+          "traceparent": null,
+          "deployment_concurrency_lease_id": null,
+          "failure_code": null
+        }
+      },
+      "job_variables": {}
+    },
+    {
+      "id": "06b17e82-d8ea-78b2-8000-f34ba16b01e7",
+      "created": "2026-12-08T11:21:17.561184Z",
+      "updated": "2026-12-08T11:21:17.561188Z",
+      "name": "wonderful-skylark",
+      "flow_id": "7a0544d2-360b-45c6-8f45-e3b4d5f08189",
+      "flow_name": "telco-churn-data-pipeline",
+      "flow_version": null,
+      "state_id": "06b17e82-d8ea-7912-8000-100ce90cb30f",
+      "deployment_id": "027d4aa8-ebaf-498c-b507-0f9638e6de41",
+      "deployment_version_id": "06b17e17-c897-75d5-8000-a5892614b255",
+      "deployment_version_info": {
+        "type": "prefect:simple",
+        "version": "16f58819f94681c79dbc2b93ebf1d254"
+      },
+      "deployment_version": "16f58819f94681c79dbc2b93ebf1d254",
+      "work_queue_id": null,
+      "work_queue_name": null,
+      "parameters": {},
+      "idempotency_key": "scheduled 027d4aa8-ebaf-498c-b507-0f9638e6de41 13883e36-ac4e-4e79-81ad-31e504f11cb8 2026-12-08 13:22:44.487184+00:00",
+      "context": {},
+      "empirical_policy": {
+        "max_retries": 0,
+        "retry_delay_seconds": 0.0,
+        "retries": null,
+        "retry_delay": null,
+        "pause_keys": [],
+        "resuming": false,
+        "retry_type": null
+      },
+      "tags": [
+        "auto-scheduled",
+        "assignment-1",
+        "churn",
+        "dataops"
+      ],
+      "labels": {
+        "prefect.flow.id": "7a0544d2-360b-45c6-8f45-e3b4d5f08189",
+        "prefect.deployment.id": "027d4aa8-ebaf-498c-b507-0f9638e6de41"
+      },
+      "parent_task_run_id": null,
+      "state_type": "SCHEDULED",
+      "state_name": "Scheduled",
+      "run_count": 0,
+      "expected_start_time": "2026-12-08T13:22:44.487184Z",
+      "next_scheduled_start_time": "2026-12-08T13:22:44.487184Z",
+      "start_time": null,
+      "end_time": null,
+      "total_run_time": 0.0,
+      "estimated_run_time": 0.0,
+      "estimated_start_time_delta": 0.0,
+      "auto_scheduled": true,
+      "infrastructure_document_id": null,
+      "infrastructure_pid": null,
+      "created_by": {
+        "id": "13883e36-ac4e-4e79-81ad-31e504f11cb8",
+        "type": "SCHEDULE",
+        "display_value": "_InternalIntervalSchedule"
+      },
+      "work_pool_id": null,
+      "work_pool_name": null,
+      "state": {
+        "id": "06b17e82-d8ea-7912-8000-100ce90cb30f",
+        "type": "SCHEDULED",
+        "name": "Scheduled",
+        "timestamp": "2026-12-08T11:21:17.557287Z",
+        "message": "Flow run scheduled",
+        "data": null,
+        "state_details": {
+          "flow_run_id": null,
+          "task_run_id": null,
+          "child_flow_run_id": null,
+          "scheduled_time": "2026-12-08T13:22:44.487184Z",
+          "cache_key": null,
+          "cache_expiration": null,
+          "deferred": null,
+          "untrackable_result": false,
+          "pause_timeout": null,
+          "pause_reschedule": false,
+          "pause_key": null,
+          "run_input_keyset": null,
+          "refresh_cache": null,
+          "retriable": null,
+          "transition_id": null,
+          "task_parameters_id": null,
+          "traceparent": null,
+          "deployment_concurrency_lease_id": null,
+          "failure_code": null
+        }
+      },
+      "job_variables": {}
+    },
+    {
+      "id": "06b17e7b-5a88-714e-8000-2caf1613a934",
+      "created": "2026-12-08T11:19:17.661658Z",
+      "updated": "2026-12-08T11:19:17.661662Z",
+      "name": "flawless-monkey",
+      "flow_id": "7a0544d2-360b-45c6-8f45-e3b4d5f08189",
+      "flow_name": "telco-churn-data-pipeline",
+      "flow_version": null,
+      "state_id": "06b17e7b-5a88-7186-8000-32b2ef04015d",
+      "deployment_id": "027d4aa8-ebaf-498c-b507-0f9638e6de41",
+      "deployment_version_id": "06b17e17-c897-75d5-8000-a5892614b255",
+      "deployment_version_info": {
+        "type": "prefect:simple",
+        "version": "16f58819f94681c79dbc2b93ebf1d254"
+      },
+      "deployment_version": "16f58819f94681c79dbc2b93ebf1d254",
+      "work_queue_id": null,
+      "work_queue_name": null,
+      "parameters": {},
+      "idempotency_key": "scheduled 027d4aa8-ebaf-498c-b507-0f9638e6de41 13883e36-ac4e-4e79-81ad-31e504f11cb8 2026-12-08 13:20:44.487184+00:00",
+      "context": {},
+      "empirical_policy": {
+        "max_retries": 0,
+        "retry_delay_seconds": 0.0,
+        "retries": null,
+        "retry_delay": null,
+        "pause_keys": [],
+        "resuming": false,
+        "retry_type": null
+      },
+      "tags": [
+        "auto-scheduled",
+        "assignment-1",
+        "churn",
+        "dataops"
+      ],
+      "labels": {
+        "prefect.flow.id": "7a0544d2-360b-45c6-8f45-e3b4d5f08189",
+        "prefect.deployment.id": "027d4aa8-ebaf-498c-b507-0f9638e6de41"
+      },
+      "parent_task_run_id": null,
+      "state_type": "SCHEDULED",
+      "state_name": "Scheduled",
+      "run_count": 0,
+      "expected_start_time": "2026-12-08T13:20:44.487184Z",
+      "next_scheduled_start_time": "2026-12-08T13:20:44.487184Z",
+      "start_time": null,
+      "end_time": null,
+      "total_run_time": 0.0,
+      "estimated_run_time": 0.0,
+      "estimated_start_time_delta": 0.0,
+      "auto_scheduled": true,
+      "infrastructure_document_id": null,
+      "infrastructure_pid": null,
+      "created_by": {
+        "id": "13883e36-ac4e-4e79-81ad-31e504f11cb8",
+        "type": "SCHEDULE",
+        "display_value": "_InternalIntervalSchedule"
+      },
+      "work_pool_id": null,
+      "work_pool_name": null,
+      "state": {
+        "id": "06b17e7b-5a88-7186-8000-32b2ef04015d",
+        "type": "SCHEDULED",
+        "name": "Scheduled",
+        "timestamp": "2026-12-08T11:19:17.658238Z",
+        "message": "Flow run scheduled",
+        "data": null,
+        "state_details": {
+          "flow_run_id": null,
+          "task_run_id": null,
+          "child_flow_run_id": null,
+          "scheduled_time": "2026-12-08T13:20:44.487184Z",
+          "cache_key": null,
+          "cache_expiration": null,
+          "deferred": null,
+          "untrackable_result": false,
+          "pause_timeout": null,
+          "pause_reschedule": false,
+          "pause_key": null,
+          "run_input_keyset": null,
+          "refresh_cache": null,
+          "retriable": null,
+          "transition_id": null,
+          "task_parameters_id": null,
+          "traceparent": null,
+          "deployment_concurrency_lease_id": null,
+          "failure_code": null
+        }
+      },
+      "job_variables": {}
+    },
+    {
+      "id": "06b17e73-dac8-7fed-8000-42643e9c1a41",
+      "created": "2026-12-08T11:17:17.679080Z",
+      "updated": "2026-12-08T11:17:17.679085Z",
+      "name": "aquamarine-elk",
+      "flow_id": "7a0544d2-360b-45c6-8f45-e3b4d5f08189",
+      "flow_name": "telco-churn-data-pipeline",
+      "flow_version": null,
+      "state_id": "06b17e73-dac9-704f-8000-4ddf5db9d146",
+      "deployment_id": "027d4aa8-ebaf-498c-b507-0f9638e6de41",
+      "deployment_version_id": "06b17e17-c897-75d5-8000-a5892614b255",
+      "deployment_version_info": {
+        "type": "prefect:simple",
+        "version": "16f58819f94681c79dbc2b93ebf1d254"
+      },
+      "deployment_version": "16f58819f94681c79dbc2b93ebf1d254",
+      "work_queue_id": null,
+      "work_queue_name": null,
+      "parameters": {},
+      "idempotency_key": "scheduled 027d4aa8-ebaf-498c-b507-0f9638e6de41 13883e36-ac4e-4e79-81ad-31e504f11cb8 2026-12-08 13:18:44.487184+00:00",
+      "context": {},
+      "empirical_policy": {
+        "max_retries": 0,
+        "retry_delay_seconds": 0.0,
+        "retries": null,
+        "retry_delay": null,
+        "pause_keys": [],
+        "resuming": false,
+        "retry_type": null
+      },
+      "tags": [
+        "auto-scheduled",
+        "assignment-1",
+        "churn",
+        "dataops"
+      ],
+      "labels": {
+        "prefect.flow.id": "7a0544d2-360b-45c6-8f45-e3b4d5f08189",
+        "prefect.deployment.id": "027d4aa8-ebaf-498c-b507-0f9638e6de41"
+      },
+      "parent_task_run_id": null,
+      "state_type": "SCHEDULED",
+      "state_name": "Scheduled",
+      "run_count": 0,
+      "expected_start_time": "2026-12-08T13:18:44.487184Z",
+      "next_scheduled_start_time": "2026-12-08T13:18:44.487184Z",
+      "start_time": null,
+      "end_time": null,
+      "total_run_time": 0.0,
+      "estimated_run_time": 0.0,
+      "estimated_start_time_delta": 0.0,
+      "auto_scheduled": true,
+      "infrastructure_document_id": null,
+      "infrastructure_pid": null,
+      "created_by": {
+        "id": "13883e36-ac4e-4e79-81ad-31e504f11cb8",
+        "type": "SCHEDULE",
+        "display_value": "_InternalIntervalSchedule"
+      },
+      "work_pool_id": null,
+      "work_pool_name": null,
+      "state": {
+        "id": "06b17e73-dac9-704f-8000-4ddf5db9d146",
+        "type": "SCHEDULED",
+        "name": "Scheduled",
+        "timestamp": "2026-12-08T11:17:17.674097Z",
+        "message": "Flow run scheduled",
+        "data": null,
+        "state_details": {
+          "flow_run_id": null,
+          "task_run_id": null,
+          "child_flow_run_id": null,
+          "scheduled_time": "2026-12-08T13:18:44.487184Z",
+          "cache_key": null,
+          "cache_expiration": null,
+          "deferred": null,
+          "untrackable_result": false,
+          "pause_timeout": null,
+          "pause_reschedule": false,
+          "pause_key": null,
+          "run_input_keyset": null,
+          "refresh_cache": null,
+          "retriable": null,
+          "transition_id": null,
+          "task_parameters_id": null,
+          "traceparent": null,
+          "deployment_concurrency_lease_id": null,
+          "failure_code": null
+        }
+      },
+      "job_variables": {}
+    },
+    {
+      "id": "06b17e6c-5b9f-778f-8000-dca662495e73",
+      "created": "2026-12-08T11:15:17.730249Z",
+      "updated": "2026-12-08T11:15:17.730252Z",
+      "name": "bald-oxpecker",
+      "flow_id": "7a0544d2-360b-45c6-8f45-e3b4d5f08189",
+      "flow_name": "telco-churn-data-pipeline",
+      "flow_version": null,
+      "state_id": "06b17e6c-5b9f-77dc-8000-aaeedee774eb",
+      "deployment_id": "027d4aa8-ebaf-498c-b507-0f9638e6de41",
+      "deployment_version_id": "06b17e17-c897-75d5-8000-a5892614b255",
+      "deployment_version_info": {
+        "type": "prefect:simple",
+        "version": "16f58819f94681c79dbc2b93ebf1d254"
+      },
+      "deployment_version": "16f58819f94681c79dbc2b93ebf1d254",
+      "work_queue_id": null,
+      "work_queue_name": null,
+      "parameters": {},
+      "idempotency_key": "scheduled 027d4aa8-ebaf-498c-b507-0f9638e6de41 13883e36-ac4e-4e79-81ad-31e504f11cb8 2026-12-08 13:16:44.487184+00:00",
+      "context": {},
+      "empirical_policy": {
+        "max_retries": 0,
+        "retry_delay_seconds": 0.0,
+        "retries": null,
+        "retry_delay": null,
+        "pause_keys": [],
+        "resuming": false,
+        "retry_type": null
+      },
+      "tags": [
+        "auto-scheduled",
+        "assignment-1",
+        "churn",
+        "dataops"
+      ],
+      "labels": {
+        "prefect.flow.id": "7a0544d2-360b-45c6-8f45-e3b4d5f08189",
+        "prefect.deployment.id": "027d4aa8-ebaf-498c-b507-0f9638e6de41"
+      },
+      "parent_task_run_id": null,
+      "state_type": "SCHEDULED",
+      "state_name": "Scheduled",
+      "run_count": 0,
+      "expected_start_time": "2026-12-08T13:16:44.487184Z",
+      "next_scheduled_start_time": "2026-12-08T13:16:44.487184Z",
+      "start_time": null,
+      "end_time": null,
+      "total_run_time": 0.0,
+      "estimated_run_time": 0.0,
+      "estimated_start_time_delta": 0.0,
+      "auto_scheduled": true,
+      "infrastructure_document_id": null,
+      "infrastructure_pid": null,
+      "created_by": {
+        "id": "13883e36-ac4e-4e79-81ad-31e504f11cb8",
+        "type": "SCHEDULE",
+        "display_value": "_InternalIntervalSchedule"
+      },
+      "work_pool_id": null,
+      "work_pool_name": null,
+      "state": {
+        "id": "06b17e6c-5b9f-77dc-8000-aaeedee774eb",
+        "type": "SCHEDULED",
+        "name": "Scheduled",
+        "timestamp": "2026-12-08T11:15:17.726532Z",
+        "message": "Flow run scheduled",
+        "data": null,
+        "state_details": {
+          "flow_run_id": null,
+          "task_run_id": null,
+          "child_flow_run_id": null,
+          "scheduled_time": "2026-12-08T13:16:44.487184Z",
+          "cache_key": null,
+          "cache_expiration": null,
+          "deferred": null,
+          "untrackable_result": false,
+          "pause_timeout": null,
+          "pause_reschedule": false,
+          "pause_key": null,
+          "run_input_keyset": null,
+          "refresh_cache": null,
+          "retriable": null,
+          "transition_id": null,
+          "task_parameters_id": null,
+          "traceparent": null,
+          "deployment_concurrency_lease_id": null,
+          "failure_code": null
+        }
+      },
+      "job_variables": {}
+    }
+  ]
+}

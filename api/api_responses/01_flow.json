@@ -1,0 +1,34 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/flows/filter",
+    "body": {
+      "flows": {
+        "name": {
+          "any_": [
+            "telco-churn-data-pipeline"
+          ]
+        }
+      }
+    }
+  },
+  "status_code": 200,
+  "response": [
+    {
+      "id": "7a0544d2-360b-45c6-8f45-e3b4d5f08189",
+      "created": "2026-12-08T09:56:39.383578Z",
+      "updated": "2026-12-08T09:56:39.383582Z",
+      "name": "telco-churn-data-pipeline",
+      "tags": [],
+      "labels": {},
+      "created_by": {
+        "id": "7ee07db0-cc92-483a-86da-64a09930459a",
+        "type": "USER",
+        "display_value": "xi5-amargosa-nebula"
+      },
+      "updated_by": null,
+      "archived": false,
+      "archived_at": null
+    }
+  ]
+}
