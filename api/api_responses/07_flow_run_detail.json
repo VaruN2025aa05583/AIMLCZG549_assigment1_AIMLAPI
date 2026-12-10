@@ -1,0 +1,100 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/flow_runs/06b183a3-58ae-79ac-8000-3534e78205dc",
+    "body": null
+  },
+  "status_code": 200,
+  "response": {
+    "id": "06b183a3-58ae-79ac-8000-3534e78205dc",
+    "created": "2026-12-08T17:11:17.547270Z",
+    "updated": "2026-12-09T20:54:14.354276Z",
+    "name": "powerful-hoatzin",
+    "flow_id": "7a0544d2-360b-45c6-8f45-e3b4d5f08189",
+    "flow_name": "telco-churn-data-pipeline",
+    "flow_version": "16f58819f94681c79dbc2b93ebf1d254",
+    "state_id": "06b19bfe-d06f-7ffe-8000-22e296a27e0f",
+    "deployment_id": "027d4aa8-ebaf-498c-b507-0f9638e6de41",
+    "deployment_version_id": "06b17e17-c897-75d5-8000-a5892614b255",
+    "deployment_version_info": {
+      "type": "prefect:simple",
+      "version": "16f58819f94681c79dbc2b93ebf1d254"
+    },
+    "deployment_version": "16f58819f94681c79dbc2b93ebf1d254",
+    "work_queue_id": null,
+    "work_queue_name": null,
+    "parameters": {},
+    "idempotency_key": "scheduled 027d4aa8-ebaf-498c-b507-0f9638e6de41 13883e36-ac4e-4e79-81ad-31e504f11cb8 2026-12-08 19:12:44.487184+00:00",
+    "context": {},
+    "empirical_policy": {
+      "max_retries": 0,
+      "retry_delay_seconds": 0.0,
+      "retries": 0,
+      "retry_delay": 0,
+      "pause_keys": [],
+      "resuming": false,
+      "retry_type": null
+    },
+    "tags": [
+      "auto-scheduled",
+      "assignment-1",
+      "churn",
+      "dataops"
+    ],
+    "labels": {
+      "prefect.flow.id": "7a0544d2-360b-45c6-8f45-e3b4d5f08189",
+      "prefect.deployment.id": "027d4aa8-ebaf-498c-b507-0f9638e6de41"
+    },
+    "parent_task_run_id": null,
+    "state_type": "COMPLETED",
+    "state_name": "Completed",
+    "run_count": 1,
+    "expected_start_time": "2026-12-08T19:12:44.487184Z",
+    "next_scheduled_start_time": null,
+    "start_time": "2026-12-09T20:53:57.371503Z",
+    "end_time": "2026-12-09T20:54:05.027371Z",
+    "total_run_time": 7.655868,
+    "estimated_run_time": 7.655868,
+    "estimated_start_time_delta": 92472.884319,
+    "auto_scheduled": true,
+    "infrastructure_document_id": null,
+    "infrastructure_pid": null,
+    "created_by": {
+      "id": "13883e36-ac4e-4e79-81ad-31e504f11cb8",
+      "type": "SCHEDULE",
+      "display_value": "_InternalIntervalSchedule"
+    },
+    "work_pool_id": null,
+    "work_pool_name": null,
+    "state": {
+      "id": "06b19bfe-d06f-7ffe-8000-22e296a27e0f",
+      "type": "COMPLETED",
+      "name": "Completed",
+      "timestamp": "2026-12-09T20:54:05.027371Z",
+      "message": "",
+      "data": null,
+      "state_details": {
+        "flow_run_id": "06b183a3-58ae-79ac-8000-3534e78205dc",
+        "task_run_id": null,
+        "child_flow_run_id": null,
+        "scheduled_time": null,
+        "cache_key": null,
+        "cache_expiration": null,
+        "deferred": null,
+        "untrackable_result": true,
+        "pause_timeout": null,
+        "pause_reschedule": false,
+        "pause_key": null,
+        "run_input_keyset": null,
+        "refresh_cache": null,
+        "retriable": null,
+        "transition_id": "7b6e1cb6-e055-40dd-b168-0010b8f86edd",
+        "task_parameters_id": null,
+        "traceparent": null,
+        "deployment_concurrency_lease_id": null,
+        "failure_code": null
+      }
+    },
+    "job_variables": {}
+  }
+}

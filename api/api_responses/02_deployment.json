@@ -8,14 +8,19 @@
   "response": {
     "id": "027d4aa8-ebaf-498c-b507-0f9638e6de41",
     "created": "2026-12-08T09:57:23.368757Z",
-    "updated": "2026-12-08T10:52:48.677588Z",
+    "updated": "2026-12-10T12:17:44.048774Z",
     "infra_overrides": {},
     "name": "churn-pipeline-every-2-min",
-    "version_id": "06b17e17-c897-75d5-8000-a5892614b255",
-    "version": "16f58819f94681c79dbc2b93ebf1d254",
+    "version_id": "06b1a985-cdd8-75e7-8000-86deea79033f",
+    "version": "b486cdb1",
     "version_info": {
-      "type": "prefect:simple",
-      "version": "16f58819f94681c79dbc2b93ebf1d254"
+      "type": "vcs:git",
+      "version": "b486cdb1",
+      "url": "https://github.com/VaruN2025aa05583/AIMLCZG549_assigment1_AIMLAPI.git",
+      "branch": "main",
+      "message": "initial commit",
+      "commit_sha": "b486cdb17cd8e3ed811e0d7ba41196dce511f858",
+      "repository": "VaruN2025aa05583/AIMLCZG549_assigment1_AIMLAPI"
     },
     "branch": null,
     "root": null,
@@ -24,7 +29,7 @@
     "flow_id": "7a0544d2-360b-45c6-8f45-e3b4d5f08189",
     "schedule": {
       "interval": 120.0,
-      "anchor_date": "2026-12-08T10:52:44.487184Z",
+      "anchor_date": "2026-12-10T12:17:32.804414Z",
       "timezone": "UTC"
     },
     "is_schedule_active": true,
@@ -33,19 +38,19 @@
     "pending_claim": null,
     "schedules": [
       {
-        "id": "13883e36-ac4e-4e79-81ad-31e504f11cb8",
-        "created": "2026-12-08T10:52:44.505661Z",
-        "updated": "2026-12-08T11:21:17.524961Z",
+        "id": "a6a33eaa-4247-4794-a1eb-fa64a5f46d40",
+        "created": "2026-12-10T12:17:32.829403Z",
+        "updated": "2026-12-10T12:17:33.078312Z",
         "deployment_id": "027d4aa8-ebaf-498c-b507-0f9638e6de41",
         "schedule": {
           "interval": 120.0,
-          "anchor_date": "2026-12-08T10:52:44.487184Z",
+          "anchor_date": "2026-12-10T12:17:32.804414Z",
           "timezone": "UTC"
         },
         "active": true,
-        "last_scheduled_at": "2026-12-08T11:21:17.574107Z",
-        "soonest_scheduled_run": "2026-12-08T11:22:44.487184Z",
-        "latest_scheduled_run": "2026-12-08T13:22:44.487184Z",
+        "last_scheduled_at": "2026-12-10T12:17:33.354025Z",
+        "soonest_scheduled_run": "2026-12-10T12:19:32.804414Z",
+        "latest_scheduled_run": "2026-12-10T14:19:32.804414Z",
         "max_active_runs": null,
         "max_scheduled_runs": null,
         "catchup": false,
@@ -68,7 +73,7 @@
     },
     "work_queue_name": null,
     "work_queue_id": null,
-    "last_polled": "2026-12-08T11:23:39.138571Z",
+    "last_polled": "2026-12-10T12:17:58.625988Z",
     "parameter_openapi_schema": {
       "type": "object",
       "title": "Parameters",

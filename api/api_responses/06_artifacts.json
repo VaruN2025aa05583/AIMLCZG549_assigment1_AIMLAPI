@@ -10,76 +10,76 @@
   "status_code": 200,
   "response": [
     {
-      "id": "a492c036-77bb-4f6d-ba42-c63923ab2192",
-      "created": "2026-12-08T11:22:57.514062Z",
-      "updated": "2026-12-08T11:22:57.514062Z",
+      "id": "ae48c09d-c382-427f-a475-c53551637e18",
+      "created": "2026-12-10T12:18:12.685137Z",
+      "updated": "2026-12-10T12:18:12.685137Z",
       "key": "pipeline-run-summary",
       "type": "markdown",
       "description": "Headline numbers of the latest pipeline run",
-      "data": "## Pipeline run summary\n\n| Metric | Value |\n|---|---|\n| Rows processed | 7043 |\n| Columns (after normalisation) | 24 |\n| Missing values before imputation | 11 |\n| Missing numeric values after imputation | 0 |\n| Churn rate | 26.5% |\n| Encoded model features | 30 |\n| Most important feature | tenure |\n| Total duration (s) | 5.5 |\n",
+      "data": "## Pipeline run summary\n\n| Metric | Value |\n|---|---|\n| Rows processed | 7043 |\n| Columns (after normalisation) | 24 |\n| Missing values before imputation | 11 |\n| Missing numeric values after imputation | 0 |\n| Churn rate | 26.5% |\n| Encoded model features | 30 |\n| Most important feature | tenure |\n| Total duration (s) | 7.18 |\n",
       "metadata_": null,
-      "flow_run_id": "06b17e17-cc37-7fde-8000-ce52424e6c2e",
+      "flow_run_id": "06b183b2-59c6-7cab-8000-27b40a26136a",
       "task_run_id": null
     },
     {
-      "id": "3539ce5d-8fcb-4980-8549-1f15c3c11213",
-      "created": "2026-12-08T11:22:57.032250Z",
-      "updated": "2026-12-08T11:22:57.032250Z",
+      "id": "436df009-870a-45da-b161-b34f72e6cf37",
+      "created": "2026-12-10T12:18:11.826394Z",
+      "updated": "2026-12-10T12:18:11.826394Z",
       "key": "cramers-v-vs-churn",
       "type": "table",
       "description": "Association of categorical features with Churn",
       "data": "[{\"feature\": \"Contract\", \"cramers_v\": 0.41}, {\"feature\": \"OnlineSecurity\", \"cramers_v\": 0.347}, {\"feature\": \"TechSupport\", \"cramers_v\": 0.343}, {\"feature\": \"InternetService\", \"cramers_v\": 0.322}, {\"feature\": \"PaymentMethod\", \"cramers_v\": 0.303}, {\"feature\": \"OnlineBackup\", \"cramers_v\": 0.292}, {\"feature\": \"DeviceProtection\", \"cramers_v\": 0.282}, {\"feature\": \"StreamingMovies\", \"cramers_v\": 0.231}, {\"feature\": \"StreamingTV\", \"cramers_v\": 0.231}, {\"feature\": \"PaperlessBilling\", \"cramers_v\": 0.192}]",
       "metadata_": null,
-      "flow_run_id": "06b17e17-cc37-7fde-8000-ce52424e6c2e",
-      "task_run_id": "01a25564-6656-7e02-befe-a70ecbc74d37"
+      "flow_run_id": "06b183b2-59c6-7cab-8000-27b40a26136a",
+      "task_run_id": "01a25fe3-b02b-7667-929b-498a130c448a"
     },
     {
-      "id": "76ac4a41-5a56-454a-b0d2-5630b91b40bb",
-      "created": "2026-12-08T11:22:56.434988Z",
-      "updated": "2026-12-08T11:22:56.434988Z",
+      "id": "e193b65f-0c8d-4746-8265-468cb07d8a19",
+      "created": "2026-12-10T12:18:10.983108Z",
+      "updated": "2026-12-10T12:18:10.983108Z",
       "key": "feature-importance",
       "type": "table",
       "description": "Top 15 features by Random Forest importance",
       "data": "[{\"feature\": \"tenure\", \"importance\": 0.1744}, {\"feature\": \"TotalCharges\", \"importance\": 0.1433}, {\"feature\": \"Contract_Two year\", \"importance\": 0.1159}, {\"feature\": \"InternetService_Fiber optic\", \"importance\": 0.0888}, {\"feature\": \"MonthlyCharges\", \"importance\": 0.0798}, {\"feature\": \"PaymentMethod_Electronic check\", \"importance\": 0.069}, {\"feature\": \"Contract_One year\", \"importance\": 0.0433}, {\"feature\": \"OnlineSecurity_Yes\", \"importance\": 0.0328}, {\"feature\": \"TechSupport_Yes\", \"importance\": 0.0276}, {\"feature\": \"OnlineSecurity_No internet service\", \"importance\": 0.0262}, {\"feature\": \"OnlineBackup_No internet service\", \"importance\": 0.0207}, {\"feature\": \"StreamingMovies_No internet service\", \"importance\": 0.0184}, {\"feature\": \"StreamingTV_No internet service\", \"importance\": 0.0166}, {\"feature\": \"PaperlessBilling\", \"importance\": 0.0158}, {\"feature\": \"TechSupport_No internet service\", \"importance\": 0.0147}]",
       "metadata_": null,
-      "flow_run_id": "06b17e17-cc37-7fde-8000-ce52424e6c2e",
-      "task_run_id": "01a25564-6656-7e02-befe-a70ecbc74d37"
+      "flow_run_id": "06b183b2-59c6-7cab-8000-27b40a26136a",
+      "task_run_id": "01a25fe3-b02b-7667-929b-498a130c448a"
     },
     {
-      "id": "6e3edb2f-700e-4e51-9a0c-9acc6f835b60",
-      "created": "2026-12-08T11:22:52.762589Z",
-      "updated": "2026-12-08T11:22:52.762589Z",
+      "id": "de80c128-e6fc-4fb8-a035-478d3d54d0fc",
+      "created": "2026-12-10T12:18:06.629816Z",
+      "updated": "2026-12-10T12:18:06.629816Z",
       "key": "missing-values-report",
       "type": "table",
       "description": "Missing values found before imputation",
       "data": "[{\"column\": \"TotalCharges\", \"missing_count\": 11}]",
       "metadata_": null,
-      "flow_run_id": "06b17e17-cc37-7fde-8000-ce52424e6c2e",
-      "task_run_id": "01a25564-61e5-7fb2-9eef-dae7d869b39c"
+      "flow_run_id": "06b183b2-59c6-7cab-8000-27b40a26136a",
+      "task_run_id": "01a25fe3-a946-74e4-b4da-a4380c40ed8b"
     },
     {
-      "id": "7d2ee267-d63f-4712-bf4d-6351a009136d",
-      "created": "2026-12-08T11:22:52.302750Z",
-      "updated": "2026-12-08T11:22:52.302750Z",
+      "id": "319d1378-b71f-4e37-830c-c1e384139d3a",
+      "created": "2026-12-10T12:18:05.823584Z",
+      "updated": "2026-12-10T12:18:05.823584Z",
       "key": "summary-statistics",
       "type": "table",
       "description": "Summary statistics of numeric features",
       "data": "[{\"feature\": \"tenure\", \"count\": 7043.0, \"mean\": 32.371, \"std\": 24.559, \"min\": 0.0, \"25%\": 9.0, \"50%\": 29.0, \"75%\": 55.0, \"max\": 72.0}, {\"feature\": \"MonthlyCharges\", \"count\": 7043.0, \"mean\": 64.762, \"std\": 30.09, \"min\": 18.25, \"25%\": 35.5, \"50%\": 70.35, \"75%\": 89.85, \"max\": 118.75}, {\"feature\": \"TotalCharges\", \"count\": 7032.0, \"mean\": 2283.3, \"std\": 2266.771, \"min\": 18.8, \"25%\": 401.45, \"50%\": 1397.475, \"75%\": 3794.738, \"max\": 8684.8}, {\"feature\": \"SeniorCitizen\", \"count\": 7043.0, \"mean\": 0.162, \"std\": 0.369, \"min\": 0.0, \"25%\": 0.0, \"50%\": 0.0, \"75%\": 0.0, \"max\": 1.0}]",
       "metadata_": null,
-      "flow_run_id": "06b17e17-cc37-7fde-8000-ce52424e6c2e",
-      "task_run_id": "01a25564-61e5-7fb2-9eef-dae7d869b39c"
+      "flow_run_id": "06b183b2-59c6-7cab-8000-27b40a26136a",
+      "task_run_id": "01a25fe3-a946-74e4-b4da-a4380c40ed8b"
     },
     {
-      "id": "1bd4c940-f352-4987-82a7-822b756cf4cf",
-      "created": "2026-12-08T11:20:57.179554Z",
-      "updated": "2026-12-08T11:20:57.179554Z",
-      "key": "pipeline-run-summary",
-      "type": "markdown",
-      "description": "Headline numbers of the latest pipeline run",
-      "data": "## Pipeline run summary\n\n| Metric | Value |\n|---|---|\n| Rows processed | 7043 |\n| Columns (after normalisation) | 24 |\n| Missing values before imputation | 11 |\n| Missing numeric values after imputation | 0 |\n| Churn rate | 26.5% |\n| Encoded model features | 30 |\n| Most important feature | tenure |\n| Total duration (s) | 5.37 |\n",
+      "id": "01e3c27c-4f68-40d6-85d1-e4ac47876b6a",
+      "created": "2026-12-09T20:54:24.484358Z",
+      "updated": "2026-12-09T20:54:24.484358Z",
+      "key": "missing-values-report",
+      "type": "table",
+      "description": "Missing values found before imputation",
+      "data": "[{\"column\": \"TotalCharges\", \"missing_count\": 11}]",
       "metadata_": null,
-      "flow_run_id": "06b17e17-cc37-7da0-8000-f7fe8e14aa7f",
-      "task_run_id": null
+      "flow_run_id": "06b183aa-dab6-7e02-8000-fa6da48fd076",
+      "task_run_id": "01a25c95-fdac-77df-893f-ccf23926eed2"
     }
   ]
 }

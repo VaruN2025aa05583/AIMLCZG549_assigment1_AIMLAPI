@@ -8,10 +8,17 @@
           "any_": [
             "027d4aa8-ebaf-498c-b507-0f9638e6de41"
           ]
+        },
+        "state": {
+          "type": {
+            "any_": [
+              "COMPLETED"
+            ]
+          }
         }
       }
     }
   },
   "status_code": 200,
-  "response": 103
+  "response": 276
 }

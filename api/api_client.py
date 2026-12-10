@@ -97,8 +97,9 @@ def main() -> None:
 
     # ---- 3. Flow-run history ---------------------------------------------
     header("3. RECENT FLOW RUNS")
+    completed = {"state": {"type": {"any_": ["COMPLETED"]}}}
     runs = call("03_flow_runs", "POST", "/flow_runs/filter", {
-        "flow_runs": {"deployment_id": {"any_": [dep_id]}},
+        "flow_runs": {"deployment_id": {"any_": [dep_id]}, **completed},
         "sort": "START_TIME_DESC", "limit": 5,
     }).json()
     print(f"  {'Run name':<26}{'State':<12}{'Start time (UTC)':<30}{'Run time (s)':>12}")
@@ -107,8 +108,8 @@ def main() -> None:
               f"{str(r.get('start_time')):<30}{(r.get('total_run_time') or 0):>12.1f}")
 
     count = call("04_flow_run_count", "POST", "/flow_runs/count",
-                 {"flow_runs": {"deployment_id": {"any_": [dep_id]}}}).json()
-    print(f"\n  Total runs of this deployment so far: {count}")
+                 {"flow_runs": {"deployment_id": {"any_": [dep_id]}, **completed}}).json()
+    print(f"\n  Total completed runs of this deployment so far: {count}")
 
     # ---- 4. Logs of the latest run ---------------------------------------
     header("4. LOGS OF THE LATEST RUN")
@@ -128,12 +129,16 @@ def main() -> None:
     for a in arts:
         print(f"  {str(a.get('key')):<26} type={str(a.get('type')):<9} created={str(a.get('created'))[:19]}")
 
-    # ---- 6. Platform version ---------------------------------------------
-    header("6. PLATFORM VERSION")
-    try:
-        print("  Prefect API version:", call("07_version", "GET", "/admin/version").json())
-    except requests.HTTPError as exc:
-        print(f"  (version endpoint not available on this workspace: {exc})")
+    # ---- 6. Latest flow run detail ---------------------------------------
+    header("6. LATEST FLOW RUN DETAIL")
+    if runs:
+        run = call("07_flow_run_detail", "GET", f"/flow_runs/{runs[0]['id']}").json()
+        print(f"  Run name   : {run['name']}")
+        print(f"  Run ID     : {run['id']}")
+        print(f"  State      : {run.get('state_type')} ({run.get('state_name')})")
+        print(f"  Start time : {run.get('start_time')}")
+        print(f"  Run time   : {run.get('total_run_time')} s")
+        print(f"  Tags       : {run.get('tags')}")
 
     print(f"\nDone. Raw responses saved in {OUT_DIR}")
 
